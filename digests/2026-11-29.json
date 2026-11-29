@@ -1,0 +1,53 @@
+{
+  "date": "2026-11-29",
+  "status": "published",
+  "generatedAt": "2026-11-29T04:10:49.655Z",
+  "itemCount": 5,
+  "items": [
+    {
+      "id": "1",
+      "title": "[程序员] 实测 1000 个 Agent 并发，rpi 只用了 410.43 MiB 内存",
+      "url": "https://www.v2ex.com/t/1260686#reply0",
+      "source": "V2EX",
+      "topic": "编程 / 工程实践",
+      "summary": "rpi 新增 --host 模式：同一 work 区的 Agent 共用宿主进程和一套 Tokio 运行时，会话仍各自独立；实测 1000 个 Agent 并发占用约 410 MiB 内存，可供多 Agent 部署参考。",
+      "publishedAt": "2026-11-29T04:08:39.000Z"
+    },
+    {
+      "id": "2",
+      "title": "技术总结|OpenSpec 实战：如何先写规格，再让 AI 写代码",
+      "url": "https://juejin.cn/post/7713045905700995123",
+      "source": "掘金",
+      "topic": "编程 / 工程实践",
+      "summary": "介绍如何用 OpenSpec 先写规格、再让 AI 生成代码，针对跨天开发中需求散落在几十轮对话、改到后面已记不清原始行为的常见问题，给出可落地的流程。",
+      "publishedAt": "2026-11-29T03:36:11.000Z"
+    },
+    {
+      "id": "3",
+      "title": "为什么国产大模型进步放缓了？",
+      "url": "https://juejin.cn/post/7713004894899470390",
+      "source": "掘金",
+      "topic": "AI / 机器学习",
+      "summary": "从 Qwen4-Max 的技术报告切入，讨论在数据见底、蒸馏渠道收窄、算力受限的背景下，国产大模型性能提升放缓的原因，属于带观点的分析。",
+      "publishedAt": "2026-11-29T03:22:20.000Z"
+    },
+    {
+      "id": "4",
+      "title": "微信开源 WeMM-Ecom：多模态基础模型家族、基于真实电商需求驱动",
+      "url": "https://www.oschina.net/news/503871",
+      "source": "开源中国",
+      "topic": "AI / 机器学习",
+      "summary": "微信视觉团队开源面向电商场景的多模态模型 WeMM-Ecom，代码已放出。它针对真实电商需求，例如区分外观相似、总重相同但属于不同 SKU 的咖啡豆组合装。",
+      "publishedAt": "2026-11-27T11:20:47.000Z"
+    },
+    {
+      "id": "5",
+      "title": "大厂的应届生名额，正在先让给 AI 预算",
+      "url": "http://www.geekpark.net/news/374601",
+      "source": "极客公园",
+      "topic": "设计 / 产品",
+      "summary": "微软公开承认已延缓应届生招聘进度。文章以播客访谈为线索，讨论大厂在 AI 预算与校招名额之间的取舍，以及组织结构随之调整的动向。",
+      "publishedAt": "2026-11-27T09:26:31.000Z"
+    }
+  ]
+}
