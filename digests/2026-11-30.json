@@ -1,0 +1,53 @@
+{
+  "date": "2026-11-30",
+  "status": "published",
+  "generatedAt": "2026-11-30T04:44:14.107Z",
+  "itemCount": 5,
+  "items": [
+    {
+      "id": "1",
+      "title": "[分享创造] 做了个 Postgresql 插件，完美的解决了集成 duckdb 做 OLAP 加速的痛点",
+      "url": "https://www.v2ex.com/t/1260905#reply0",
+      "source": "V2EX",
+      "topic": "编程 / 工程实践",
+      "summary": "作者开源 PostgreSQL 插件 pg_prism，为业务表建立本地 DuckDB 列式镜像，数据经 WAL 在后台同步，报表查询继续沿用原表名和 SQL，无需另部署分析库。",
+      "publishedAt": "2026-11-30T04:30:33.000Z"
+    },
+    {
+      "id": "2",
+      "title": "Herald：用消息队列的思路，把多渠道通知的可靠性做扎实",
+      "url": "https://www.oschina.net/news/503878",
+      "source": "开源中国",
+      "topic": "编程 / 工程实践",
+      "summary": "开源项目 Herald 借鉴消息队列思路处理多渠道通知链路，针对告警是否发出、接口返回成功但用户没收到、渠道失效、超时升级等常见问题，讨论可靠性设计。",
+      "publishedAt": "2026-11-28T14:20:29.000Z"
+    },
+    {
+      "id": "3",
+      "title": "👍JeeSite AI 智枢：模型、工具、智能体、表单帮填，一处配置，处处用",
+      "url": "https://www.oschina.net/news/503888",
+      "source": "开源中国",
+      "topic": "AI / 机器学习",
+      "summary": "JeeSite AI 基于 Spring AI 2.x 实现，把模型、工具、知识库和智能体集中在后台配置，业务系统通过对话或接口调用，可作正式项目或学习 AI 开发的参考。",
+      "publishedAt": "2026-11-30T01:47:36.000Z"
+    },
+    {
+      "id": "4",
+      "title": "[Linux] 和朋友聊天，他说只要让 qwen3.8-fn, strata 推理的，一直跑就能把 fcitx 用 rust 实现一遍，跑了一周你们猜怎么样",
+      "url": "https://www.v2ex.com/t/1260900#reply0",
+      "source": "V2EX",
+      "topic": "AI / 机器学习",
+      "summary": "有人尝试让模型持续推理、把 fcitx 用 Rust 重写一遍，一周下来只搭出架子，最终仍靠 codex 完成。项目已独立于 fcitx，界面由 Rust 自行渲染。",
+      "publishedAt": "2026-11-30T04:15:20.000Z"
+    },
+    {
+      "id": "5",
+      "title": "谷歌改版，取消标志性搜索按钮；马斯克：特斯拉FSD 将推出「点到即走」；《GTA 6》首周收入 47亿美元",
+      "url": "http://www.geekpark.net/news/374627",
+      "source": "极客公园",
+      "topic": "设计 / 产品",
+      "summary": "谷歌搜索页面改版，取消了标志性的搜索按钮，这一交互变动值得产品与设计从业者留意；同一早报还收录了特斯拉 FSD、GTA 6 等消息。",
+      "publishedAt": "2026-11-29T01:19:43.000Z"
+    }
+  ]
+}
