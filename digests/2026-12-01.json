@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-01",
+  "status": "published",
+  "generatedAt": "2026-12-01T12:33:23.129Z",
+  "itemCount": 5,
+  "items": [
+    {
+      "id": "1",
+      "title": "Anthropic 模型在基于格的后量子算法中发现弱点",
+      "url": "https://www.solidot.org/story?sid=86040",
+      "source": "Solidot",
+      "topic": "AI / 机器学习",
+      "summary": "Anthropic 称内部模型在基于格的后量子算法中发现了弱点，而 NIST 批准的后量子算法里有三种基于格。这关系到后量子加密的可信度，密码学与安全方向值得关注。",
+      "publishedAt": "2026-12-01T09:58:26.000Z"
+    },
+    {
+      "id": "2",
+      "title": "GLM-5.4 实测：Loop 给大模型带来了什么",
+      "url": "http://www.geekpark.net/news/374703",
+      "source": "极客公园",
+      "topic": "AI / 机器学习",
+      "summary": "智谱发布新一代旗舰模型 GLM-5.4，文章实测了其 Loop 机制带来的变化。与前几代主打参数与跑分不同，这次迭代重心落在机制层面，适合关注国产模型思路的人。",
+      "publishedAt": "2026-11-30T14:10:44.000Z"
+    },
+    {
+      "id": "3",
+      "title": "这家公司用了十五年 vSphere，报价翻三倍后他们一个周末就迁走了",
+      "url": "https://www.oschina.net/news/503947/vmware-migration-reduces-romanoff-renovations-it-costs",
+      "source": "开源中国",
+      "topic": "编程 / 工程实践",
+      "summary": "一家用了十五年 vSphere 的公司，在报价涨到原来近三倍后，一个周末就完成了迁移。文中交代了触发点与迁移过程，可供正在评估虚拟化成本与替代方案的团队参考。",
+      "publishedAt": "2026-12-01T03:16:09.000Z"
+    },
+    {
+      "id": "4",
+      "title": "uya-agent 1.0.0：进入内置 tmux 与真 tty 时代",
+      "url": "https://www.oschina.net/news/503959",
+      "source": "开源中国",
+      "topic": "编程 / 工程实践",
+      "summary": "uya-agent 是单文件编程 Agent，不依赖 node、python 和容器。1.0.0 版本加入 tmux 式窗口管理和真 tty，展示了单文件形态下如何实现交互式终端管理。",
+      "publishedAt": "2026-12-01T09:07:50.000Z"
+    },
+    {
+      "id": "5",
+      "title": "体验「小豆」一周：国内最好的 PA，依然不够「好用」｜AI 上新",
+      "url": "http://www.geekpark.net/news/374701",
+      "source": "极客公园",
+      "topic": "设计 / 产品",
+      "summary": "豆包旗下个人智能体「小豆」公测后的上手体验。文章在肯定其为国内较好 PA 的同时，也指出它仍不够好用，对 Personal AI 这类产品的现状与短板有具体描述。",
+      "publishedAt": "2026-11-30T14:05:53.000Z"
+    }
+  ]
+}
