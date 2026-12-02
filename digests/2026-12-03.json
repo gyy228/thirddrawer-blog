@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-03",
+  "status": "published",
+  "generatedAt": "2026-12-02T18:46:47.276Z",
+  "itemCount": 5,
+  "items": [
+    {
+      "id": "1",
+      "title": "谷歌 DeepMind 开源细胞反应预测模型“CellGemma”",
+      "url": "https://www.oschina.net/news/504003/google-deepmind-cellgemma",
+      "source": "开源中国",
+      "topic": "AI / 机器学习",
+      "summary": "DeepMind 开源细胞反应预测模型 CellGemma，用于预测细胞对药物的反应。简介举例称，它曾在实验室里用算法找出让原本对 CAR-T 免疫疗法无反应的肿瘤细胞变得有反应的药，12 月 1 日发布。",
+      "publishedAt": "2026-12-02T11:14:28.000Z"
+    },
+    {
+      "id": "2",
+      "title": "ty 1.0 正式发布：Rust 编写的 Python 类型检查器、已被 OpenAI 广泛部署使用",
+      "url": "https://www.oschina.net/news/503991/astral-ty-1-0",
+      "source": "开源中国",
+      "topic": "编程 / 工程实践",
+      "summary": "Astral 发布 ty 1.0 正式版，这是用 Rust 编写的 Python 类型检查器兼语言服务器，定位为 mypy、Pyright 的替代品，与 uv、Ruff 出自同一家公司。简介称它已被 OpenAI 广泛部署使用。",
+      "publishedAt": "2026-12-02T07:03:23.000Z"
+    },
+    {
+      "id": "3",
+      "title": "[Mac mini] Mac mini M4 16GB 作为家庭服务器兼主力机，长期运行 Docker 和 AI Agent 的一些体验",
+      "url": "https://www.v2ex.com/t/1261742#reply0",
+      "source": "V2EX",
+      "topic": "编程 / 工程实践",
+      "summary": "一位用户记录把 Mac mini M4 16GB 同时当主力机和家庭服务器长期运行的体验，涉及 USB4 外置系统盘、用 OrbStack 跑 Docker 与 AI Agent 等具体配置，是可参考的实践记录。",
+      "publishedAt": "2026-12-02T17:37:45.000Z"
+    },
+    {
+      "id": "4",
+      "title": "互相猜忌的硅谷，又一起给 AI「自进化」喊刹车",
+      "url": "http://www.geekpark.net/news/374752",
+      "source": "极客公园",
+      "topic": "AI / 机器学习",
+      "summary": "Anthropic CEO Dario Amodei 在 11 月 30 日发表长文，称公司先给自己定下试验性规矩；OpenAI 同期也有动作，两家重新引出关于是否为 AI 模型发展减速的讨论。",
+      "publishedAt": "2026-12-01T13:28:22.000Z"
+    },
+    {
+      "id": "5",
+      "title": "久违的金属机身，重回 6 英寸的便携感受：Kindle 2026 体验",
+      "url": "https://sspai.com/post/119867",
+      "source": "少数派",
+      "topic": "设计 / 产品",
+      "summary": "少数派体验 2026 款 Kindle。亚马逊本轮更新了 Kindle、Paperwhite 与 Colorsoft 三条产品线，其中基础款新增 32GB 存储和铝金属机身，并回到 6 英寸的便携尺寸。",
+      "publishedAt": "2026-12-02T03:37:05.000Z"
+    }
+  ]
+}
