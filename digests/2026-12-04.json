@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-04",
+  "status": "published",
+  "generatedAt": "2026-12-03T22:29:58.935Z",
+  "itemCount": 5,
+  "items": [
+    {
+      "id": "1",
+      "title": "亚马逊发布开放权重模型“Amazon Ergo”：专为长时程任务设计、拥有 1.1 万亿参数",
+      "url": "https://www.oschina.net/news/504039/amazon-ergo",
+      "source": "开源中国",
+      "topic": "AI / 机器学习",
+      "summary": "亚马逊发布首个开放权重模型 Amazon Ergo，1.1 万亿参数，专为长时程任务设计，并公布输入每百万 token 1 美元、输出 3 美元的价格与输出速度。",
+      "publishedAt": "2026-12-03T09:27:54.000Z"
+    },
+    {
+      "id": "2",
+      "title": "两天内连发 Go 和 Rust 版，Laravel 押注 AI 写代码的未来",
+      "url": "https://www.oschina.net/news/504036/laravel-for-rust-golang",
+      "source": "开源中国",
+      "topic": "编程 / 工程实践",
+      "summary": "Laravel 两天内先后发布 Rust 版和 Go 版框架，创始人 Taylor Otwell 称这是献给社区的礼物，并在公开信中谈到 AI 写代码时代框架的走向。",
+      "publishedAt": "2026-12-03T07:39:08.000Z"
+    },
+    {
+      "id": "3",
+      "title": "有多少企业，其实根本没学会怎么用好 AI Coding？",
+      "url": "http://www.geekpark.net/news/374844",
+      "source": "极客公园",
+      "topic": "设计 / 产品",
+      "summary": "阿里云刘伟光一年走访近 200 家企业后的观察：不少公司买了 AI Coding 工具，却没在流程和用法上真正落地，文章分析企业用不好 AI 编程的症结。",
+      "publishedAt": "2026-12-03T06:08:50.000Z"
+    },
+    {
+      "id": "4",
+      "title": "2026 苹果年度 App 发布：AI 退居幕后，「古法手搓」获大奖",
+      "url": "https://www.ifanr.com/1698237?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "topic": "设计 / 产品",
+      "summary": "2026 年 App Store Awards 年度应用揭晓，编辑从 19 款入围作品中选出五款。文章认为今年 AI 退居幕后，获奖作品靠扎实的设计与手工打磨取胜。",
+      "publishedAt": "2026-12-03T16:11:51.000Z"
+    },
+    {
+      "id": "5",
+      "title": "[程序员] 2020 年没有实现的 Android 开发梦想，几年后我用 AI 实现了，而且没用 Android Studio",
+      "url": "https://www.v2ex.com/t/1262031#reply0",
+      "source": "V2EX",
+      "topic": "编程 / 工程实践",
+      "summary": "作者 2020 年学 Android 开发未果，如今借助 AI 不装 Android Studio 就做出原生 APK，文中记录了从想法到成品的实现过程与对体积、内存的考虑。",
+      "publishedAt": "2026-12-03T18:38:46.000Z"
+    }
+  ]
+}
